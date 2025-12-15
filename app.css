@@ -23,9 +23,10 @@
 
     .container {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
       gap: 20px;
       padding: 20px;
+      
     }
     .card {
       background: #fff;
@@ -63,6 +64,7 @@ gap: 20px;
 padding: 30px;
 max-width: 1200px;
 margin: auto;
+
 }
 .card {
 background: white;
